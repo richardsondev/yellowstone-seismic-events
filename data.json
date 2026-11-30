@@ -27,6 +27,19 @@
       "version": null
     },
     {
+      "identifier": "mb90214478",
+      "authority": "MB",
+      "eventType": "eq",
+      "originTimeUtc": 1795908224.43,
+      "latitudeDeg": 44.7373333333333,
+      "longitudeDeg": -111.124666666667,
+      "depthKm": 9.68,
+      "magnitude": -0.13,
+      "isLocal": false,
+      "nearestTown": null,
+      "version": null
+    },
+    {
       "identifier": "uu80165406",
       "authority": "UU",
       "eventType": "eq",
@@ -183,6 +196,19 @@
       "version": null
     },
     {
+      "identifier": "uu80166151",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1795658480.6399994,
+      "latitudeDeg": 44.842166666666664,
+      "longitudeDeg": -110.10283333333334,
+      "depthKm": 9.26,
+      "magnitude": 0.54,
+      "isLocal": true,
+      "nearestTown": "{'town': 'Cooke City, MT', 'bearing': 'SW', 'distanceKM': 23.441086309655695}",
+      "version": null
+    },
+    {
       "identifier": "uu80165871",
       "authority": "UU",
       "eventType": "eq",
@@ -219,6 +245,19 @@
       "magnitude": 1.24,
       "isLocal": true,
       "nearestTown": "{'town': 'Milford, UT', 'bearing': 'NNE', 'distanceKM': 15.085614502176542}",
+      "version": null
+    },
+    {
+      "identifier": "uu80166736",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1795990706.5599995,
+      "latitudeDeg": 38.502,
+      "longitudeDeg": -112.91283333333334,
+      "depthKm": 2.62,
+      "magnitude": 0.98,
+      "isLocal": true,
+      "nearestTown": "{'town': 'Milford, UT', 'bearing': 'NE', 'distanceKM': 14.469219311858014}",
       "version": null
     },
     {
@@ -568,6 +607,19 @@
       "longitudeDeg": -111.109,
       "depthKm": 10.01,
       "magnitude": -0.27,
+      "isLocal": false,
+      "nearestTown": null,
+      "version": null
+    },
+    {
+      "identifier": "mb90214473",
+      "authority": "MB",
+      "eventType": "eq",
+      "originTimeUtc": 1795902866.79,
+      "latitudeDeg": 44.7405,
+      "longitudeDeg": -111.131,
+      "depthKm": 8.25,
+      "magnitude": 0.65,
       "isLocal": false,
       "nearestTown": null,
       "version": null
@@ -1012,6 +1064,19 @@
       "magnitude": 0.5,
       "isLocal": false,
       "nearestTown": null,
+      "version": null
+    },
+    {
+      "identifier": "uu80166166",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1795667618.6100006,
+      "latitudeDeg": 38.48883333333333,
+      "longitudeDeg": -112.89366666666666,
+      "depthKm": 4.49,
+      "magnitude": 1.45,
+      "isLocal": true,
+      "nearestTown": "{'town': 'Milford, UT', 'bearing': 'NE', 'distanceKM': 14.441801114733856}",
       "version": null
     },
     {
@@ -1769,6 +1834,19 @@
       "version": null
     },
     {
+      "identifier": "uu80166741",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1795994415.7999992,
+      "latitudeDeg": 44.62616666666667,
+      "longitudeDeg": -110.97883333333333,
+      "depthKm": 9.37,
+      "magnitude": 0.2,
+      "isLocal": true,
+      "nearestTown": "{'town': 'West Yellowstone, MT', 'bearing': 'ESE', 'distanceKM': 10.685439229937034}",
+      "version": null
+    },
+    {
       "identifier": "uu80165136",
       "authority": "UU",
       "eventType": "eq",
@@ -2302,6 +2380,19 @@
       "version": null
     },
     {
+      "identifier": "uu80166156",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1795663394.7999992,
+      "latitudeDeg": 39.7635,
+      "longitudeDeg": -110.91183333333333,
+      "depthKm": 1.81,
+      "magnitude": 1.51,
+      "isLocal": true,
+      "nearestTown": "{'town': 'Castle Gate, UT', 'bearing': 'NW', 'distanceKM': 5.414826846579092}",
+      "version": null
+    },
+    {
       "identifier": "uu80165806",
       "authority": "UU",
       "eventType": "eq",
@@ -2455,6 +2546,32 @@
       "magnitude": 1.58,
       "isLocal": true,
       "nearestTown": "{'town': 'Milford, UT', 'bearing': 'NNE', 'distanceKM': 14.791974417141757}",
+      "version": null
+    },
+    {
+      "identifier": "uu80166136",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1795642956.2299995,
+      "latitudeDeg": 39.70033333333333,
+      "longitudeDeg": -110.83883333333333,
+      "depthKm": -3.44,
+      "magnitude": 1.56,
+      "isLocal": true,
+      "nearestTown": "{'town': 'Helper, UT', 'bearing': 'NE', 'distanceKM': 2.253480392695797}",
+      "version": null
+    },
+    {
+      "identifier": "uu80166126",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1795639242.459999,
+      "latitudeDeg": 44.254333333333335,
+      "longitudeDeg": -110.79433333333333,
+      "depthKm": 4.59,
+      "magnitude": 0.98,
+      "isLocal": true,
+      "nearestTown": "{'town': 'Old Faithful, WY', 'bearing': 'S', 'distanceKM': 23.04802851528242}",
       "version": null
     },
     {
