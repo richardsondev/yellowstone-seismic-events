@@ -196,6 +196,19 @@
       "version": null
     },
     {
+      "identifier": "mb90214578",
+      "authority": "MB",
+      "eventType": "eq",
+      "originTimeUtc": 1795920566.58,
+      "latitudeDeg": 44.7005,
+      "longitudeDeg": -111.123,
+      "depthKm": 2.38,
+      "magnitude": -0.22,
+      "isLocal": false,
+      "nearestTown": null,
+      "version": null
+    },
+    {
       "identifier": "uu80165386",
       "authority": "UU",
       "eventType": "eq",
@@ -329,13 +342,13 @@
       "identifier": "uu80166191",
       "authority": "UU",
       "eventType": "eq",
-      "originTimeUtc": 1795698469.039997,
-      "latitudeDeg": 38.50366666666667,
-      "longitudeDeg": -112.91016666666667,
-      "depthKm": 2.41,
-      "magnitude": 2.37,
+      "originTimeUtc": 1795698468.9799995,
+      "latitudeDeg": 38.50233333333333,
+      "longitudeDeg": -112.9145,
+      "depthKm": 2.29,
+      "magnitude": 2.38,
       "isLocal": true,
-      "nearestTown": "{'town': 'Milford, UT', 'bearing': 'NE', 'distanceKM': 14.755971899325907}",
+      "nearestTown": "{'town': 'Milford, UT', 'bearing': 'NE', 'distanceKM': 14.414240428662858}",
       "version": null
     },
     {
@@ -1028,19 +1041,6 @@
       "version": null
     },
     {
-      "identifier": "uu80164871",
-      "authority": "UU",
-      "eventType": "eq",
-      "originTimeUtc": 1794846093.4199982,
-      "latitudeDeg": 44.72416666666667,
-      "longitudeDeg": -111.126,
-      "depthKm": 11.36,
-      "magnitude": 0.7000000000000001,
-      "isLocal": true,
-      "nearestTown": "{'town': 'West Yellowstone, MT', 'bearing': 'NNW', 'distanceKM': 7.115297826293786}",
-      "version": null
-    },
-    {
       "identifier": "uu80166616",
       "authority": "UU",
       "eventType": "eq",
@@ -1376,6 +1376,19 @@
       "magnitude": 2.0,
       "isLocal": true,
       "nearestTown": "{'town': 'Milford, UT', 'bearing': 'NNE', 'distanceKM': 15.058605680000985}",
+      "version": null
+    },
+    {
+      "identifier": "uu80166141",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1795647447.6599998,
+      "latitudeDeg": 38.49366666666667,
+      "longitudeDeg": -109.6635,
+      "depthKm": 4.1,
+      "magnitude": 2.0,
+      "isLocal": true,
+      "nearestTown": "{'town': 'Moab, UT', 'bearing': 'SW', 'distanceKM': 13.274641375121504}",
       "version": null
     },
     {
@@ -1821,19 +1834,6 @@
       "version": null
     },
     {
-      "identifier": "mb90212968",
-      "authority": "MB",
-      "eventType": "eq",
-      "originTimeUtc": 1794846032.1100001,
-      "latitudeDeg": 44.7143333333333,
-      "longitudeDeg": -111.120666666667,
-      "depthKm": 3.25,
-      "magnitude": -0.04,
-      "isLocal": false,
-      "nearestTown": null,
-      "version": null
-    },
-    {
       "identifier": "uu80165831",
       "authority": "UU",
       "eventType": "eq",
@@ -2013,6 +2013,19 @@
       "magnitude": 1.56,
       "isLocal": false,
       "nearestTown": null,
+      "version": null
+    },
+    {
+      "identifier": "uu80166806",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1796030046.5099998,
+      "latitudeDeg": 44.704,
+      "longitudeDeg": -111.005,
+      "depthKm": 6.42,
+      "magnitude": 0.31,
+      "isLocal": true,
+      "nearestTown": "{'town': 'West Yellowstone, MT', 'bearing': 'ENE', 'distanceKM': 9.115501676614096}",
       "version": null
     },
     {
@@ -2208,19 +2221,6 @@
       "magnitude": 0.78,
       "isLocal": true,
       "nearestTown": "{'town': 'Saint Charles, ID', 'bearing': 'W', 'distanceKM': 11.654280555850805}",
-      "version": null
-    },
-    {
-      "identifier": "mb90212963",
-      "authority": "MB",
-      "eventType": "eq",
-      "originTimeUtc": 1794845976.5,
-      "latitudeDeg": 44.7286666666667,
-      "longitudeDeg": -111.142166666667,
-      "depthKm": 10.27,
-      "magnitude": 0.06,
-      "isLocal": false,
-      "nearestTown": null,
       "version": null
     },
     {
@@ -2588,16 +2588,29 @@
       "version": null
     },
     {
+      "identifier": "uu80166811",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1796030985.3999977,
+      "latitudeDeg": 38.49783333333333,
+      "longitudeDeg": -112.907,
+      "depthKm": 1.69,
+      "magnitude": 1.6400000000000001,
+      "isLocal": true,
+      "nearestTown": "{'town': 'Milford, UT', 'bearing': 'NE', 'distanceKM': 14.41090320418487}",
+      "version": null
+    },
+    {
       "identifier": "uu80166261",
       "authority": "UU",
       "eventType": "eq",
-      "originTimeUtc": 1795769811.4899979,
-      "latitudeDeg": 38.505,
-      "longitudeDeg": -112.90566666666666,
-      "depthKm": 3.68,
-      "magnitude": 2.2,
+      "originTimeUtc": 1795769811.5,
+      "latitudeDeg": 38.5035,
+      "longitudeDeg": -112.91283333333334,
+      "depthKm": 3.09,
+      "magnitude": 2.19,
       "isLocal": true,
-      "nearestTown": "{'town': 'Milford, UT', 'bearing': 'NE', 'distanceKM': 15.109637127815123}",
+      "nearestTown": "{'town': 'Milford, UT', 'bearing': 'NE', 'distanceKM': 14.604214462651274}",
       "version": null
     }
   ],
