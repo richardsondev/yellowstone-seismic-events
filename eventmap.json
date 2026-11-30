@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "13028e3bd667cfe6c040d1d34172b667c83b8adc",
+    "hashString": "83fa4ed14b81cb6b46643eff171c5c190a65f12a",
     "events": [
       {
         "identifier": "mb90213873",
@@ -443,16 +443,16 @@
         "identifier": "uu80166266",
         "authority": "UU",
         "eventType": "eq",
-        "originTimeUTC": 1795769946.19,
-        "latitudeDeg": 38.498,
-        "longitudeDeg": -112.90816666666667,
-        "depthKM": 3.01,
-        "magnitude": 2.37,
+        "originTimeUTC": 1795769946.1399999,
+        "latitudeDeg": 38.50183333333333,
+        "longitudeDeg": -112.914,
+        "depthKM": 2.69,
+        "magnitude": 2.41,
         "isLocal": true,
         "nearestTown": {
           "town": "Milford, UT",
           "bearing": "NE",
-          "distanceKM": 14.361886480537574
+          "distanceKM": 14.394529515802837
         }
       },
       {
@@ -485,6 +485,22 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 13.775519243784727
+        }
+      },
+      {
+        "identifier": "uu80166751",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796001962.45,
+        "latitudeDeg": 38.49166666666667,
+        "longitudeDeg": -112.89583333333333,
+        "depthKM": 3.42,
+        "magnitude": 1.98,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Milford, UT",
+          "bearing": "NE",
+          "distanceKM": 14.535745743861517
         }
       },
       {
@@ -762,18 +778,6 @@
           "bearing": "NNE",
           "distanceKM": 15.287367973998721
         }
-      },
-      {
-        "identifier": "mb90212978",
-        "authority": "MB",
-        "eventType": "eq",
-        "originTimeUTC": 1794847315.95,
-        "latitudeDeg": 44.7186666666667,
-        "longitudeDeg": -111.1415,
-        "depthKM": 10.02,
-        "magnitude": 0.3,
-        "isLocal": false,
-        "nearestTown": null
       },
       {
         "identifier": "uu80165241",
@@ -2456,6 +2460,22 @@
         }
       },
       {
+        "identifier": "uu80166766",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796007184.7199998,
+        "latitudeDeg": 38.2855,
+        "longitudeDeg": -112.297,
+        "depthKM": 6.46,
+        "magnitude": 1.6300000000000001,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Junction, UT",
+          "bearing": "NW",
+          "distanceKM": 8.59076448055736
+        }
+      },
+      {
         "identifier": "uu80165401",
         "authority": "UU",
         "eventType": "eq",
@@ -2485,6 +2505,22 @@
           "town": "Wales, UT",
           "bearing": "WNW",
           "distanceKM": 8.363298959268404
+        }
+      },
+      {
+        "identifier": "uu80166286",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1795783462.92,
+        "latitudeDeg": 39.9005,
+        "longitudeDeg": -111.62483333333333,
+        "depthKM": 3.32,
+        "magnitude": 1.28,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Birdseye, UT",
+          "bearing": "WSW",
+          "distanceKM": 7.138974571886473
         }
       },
       {
