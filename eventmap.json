@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "a2f05d5aa2c84ffd44be1d9197c0ea44ea1bb419",
+    "hashString": "408255885f0658210e7f813c5b749de7a0b1e473",
     "events": [
       {
         "identifier": "mb90213873",
@@ -29,6 +29,22 @@
           "town": "Milford, UT",
           "bearing": "NNE",
           "distanceKM": 15.655827822443522
+        }
+      },
+      {
+        "identifier": "uu80166901",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796124942.869999,
+        "latitudeDeg": 41.878,
+        "longitudeDeg": -111.50666666666666,
+        "depthKM": 4.71,
+        "magnitude": 1.49,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Garden City, UT",
+          "bearing": "SW",
+          "distanceKM": 12.098980959648209
         }
       },
       {
@@ -380,22 +396,6 @@
         }
       },
       {
-        "identifier": "uu80165031",
-        "authority": "UU",
-        "eventType": "eq",
-        "originTimeUTC": 1794930139.1800003,
-        "latitudeDeg": 38.516,
-        "longitudeDeg": -112.92383333333333,
-        "depthKM": 4.15,
-        "magnitude": 1.5,
-        "isLocal": true,
-        "nearestTown": {
-          "town": "Milford, UT",
-          "bearing": "NNE",
-          "distanceKM": 15.255474190208576
-        }
-      },
-      {
         "identifier": "uu80166721",
         "authority": "UU",
         "eventType": "eq",
@@ -589,6 +589,22 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 14.394529515802837
+        }
+      },
+      {
+        "identifier": "uu80166866",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796100665.33,
+        "latitudeDeg": 37.221,
+        "longitudeDeg": -112.85666666666667,
+        "depthKM": 19.11,
+        "magnitude": 0.93,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Springdale, UT",
+          "bearing": "ENE",
+          "distanceKM": 13.067164129879867
         }
       },
       {
