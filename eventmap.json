@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "91a7c3d7ac0de564bc765af8d85b89ef93012164",
+    "hashString": "9aa017fbf1d125e626280e5891542bdc63620a07",
     "events": [
       {
         "identifier": "uu80165796",
@@ -405,6 +405,22 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 14.877637781600997
+        }
+      },
+      {
+        "identifier": "uu80166981",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796238917.5,
+        "latitudeDeg": 41.44133333333333,
+        "longitudeDeg": -112.97066666666667,
+        "depthKM": 7.68,
+        "magnitude": 1.61,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Lakeside, UT",
+          "bearing": "NNW",
+          "distanceKM": 25.831696979394923
         }
       },
       {
@@ -2893,22 +2909,6 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 14.323941023504364
-        }
-      },
-      {
-        "identifier": "uu80165401",
-        "authority": "UU",
-        "eventType": "eq",
-        "originTimeUTC": 1795032833.829998,
-        "latitudeDeg": 39.51316666666666,
-        "longitudeDeg": -112.05633333333333,
-        "depthKM": 4.36,
-        "magnitude": 1.5,
-        "isLocal": true,
-        "nearestTown": {
-          "town": "Mills, UT",
-          "bearing": "NW",
-          "distanceKM": 4.124615937365743
         }
       },
       {
