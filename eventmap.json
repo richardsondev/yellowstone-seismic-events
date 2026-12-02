@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "661bd05244a5780230c7b075a13f9b129afd7cba",
+    "hashString": "c7c4ca1da5555f50ef9d46bd4cf040f8ceae1c5e",
     "events": [
       {
         "identifier": "mb90213873",
@@ -981,6 +981,22 @@
           "town": "West Yellowstone, MT",
           "bearing": "N",
           "distanceKM": 8.460996071969383
+        }
+      },
+      {
+        "identifier": "uu80166951",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796202437.8099995,
+        "latitudeDeg": 41.5695,
+        "longitudeDeg": -109.89616666666667,
+        "depthKM": -3.35,
+        "magnitude": 3.29,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Little America, WY",
+          "bearing": "NW",
+          "distanceKM": 4.1713698715786265
         }
       },
       {
