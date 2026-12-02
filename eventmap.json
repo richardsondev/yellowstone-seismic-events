@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "1939b1f20337f7be7f1e54f2260cfacf523946bd",
+    "hashString": "12e9bf42c5676d21c6489e4ce13b473b8037e6a6",
     "events": [
       {
         "identifier": "uu80165796",
@@ -1866,6 +1866,22 @@
         "magnitude": -0.11,
         "isLocal": false,
         "nearestTown": null
+      },
+      {
+        "identifier": "uu80166976",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796231882.09,
+        "latitudeDeg": 41.43866666666667,
+        "longitudeDeg": -112.98216666666667,
+        "depthKM": 7.15,
+        "magnitude": 1.3,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Lakeside, UT",
+          "bearing": "NNW",
+          "distanceKM": 25.892924650276562
+        }
       },
       {
         "identifier": "uu80166141",
