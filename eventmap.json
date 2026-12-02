@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "be1dc2ead6e045fd11717e520ff451310d48cfbd",
+    "hashString": "011ed8527f5171201566970786f5c31b5be4d650",
     "events": [
       {
         "identifier": "uu80165796",
@@ -3466,6 +3466,22 @@
         "magnitude": 0.59,
         "isLocal": false,
         "nearestTown": null
+      },
+      {
+        "identifier": "uu80167001",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796252618.6399994,
+        "latitudeDeg": 40.325,
+        "longitudeDeg": -111.309,
+        "depthKM": 9.38,
+        "magnitude": 1.78,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Wallsburg, UT",
+          "bearing": "SE",
+          "distanceKM": 11.871711717136082
+        }
       }
     ]
   },
