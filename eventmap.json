@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "43dc0dbdf055fa04e8fa36887af80d6c745b618b",
+    "hashString": "5075b3769205aaef9f1430ab91e24995f9890ee2",
     "events": [
       {
         "identifier": "uu80165796",
@@ -1263,16 +1263,16 @@
         "identifier": "uu80165646",
         "authority": "UU",
         "eventType": "eq",
-        "originTimeUTC": 1795184763.5,
-        "latitudeDeg": 44.38033333333333,
-        "longitudeDeg": -110.771,
-        "depthKM": 7.68,
+        "originTimeUTC": 1795184763.49,
+        "latitudeDeg": 44.380833333333335,
+        "longitudeDeg": -110.77166666666666,
+        "depthKM": 7.67,
         "magnitude": 0.84,
         "isLocal": true,
         "nearestTown": {
           "town": "Old Faithful, WY",
           "bearing": "SSE",
-          "distanceKM": 10.158756195550662
+          "distanceKM": 10.084199047820464
         }
       },
       {
@@ -3117,6 +3117,22 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 14.685237666179985
+        }
+      },
+      {
+        "identifier": "uu80167026",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796316218.1399994,
+        "latitudeDeg": 44.6245,
+        "longitudeDeg": -110.97833333333334,
+        "depthKM": 8.63,
+        "magnitude": 0.13,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "West Yellowstone, MT",
+          "bearing": "ESE",
+          "distanceKM": 10.7926999250105
         }
       },
       {
