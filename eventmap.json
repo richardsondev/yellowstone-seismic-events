@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "566886945c76b5366f9a46f5801a282dc753c709",
+    "hashString": "5da126eed1200d36084e55d50f71b781683ad36b",
     "events": [
       {
         "identifier": "uu80165796",
@@ -405,6 +405,22 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 14.397907335828794
+        }
+      },
+      {
+        "identifier": "uu80167016",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796277912.6899996,
+        "latitudeDeg": 41.923833333333334,
+        "longitudeDeg": -111.4775,
+        "depthKM": 4.91,
+        "magnitude": 1.19,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Garden City, UT",
+          "bearing": "WSW",
+          "distanceKM": 7.406585564890216
         }
       },
       {
