@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "eefa4597da46845795fbddce54f8398c2414244b",
+    "hashString": "d2b842f5a10b1f7431b5ecf8663fba66b4d90831",
     "events": [
       {
         "identifier": "uu80165796",
@@ -2130,6 +2130,18 @@
           "bearing": "NE",
           "distanceKM": 14.753788038076543
         }
+      },
+      {
+        "identifier": "mb90214878",
+        "authority": "MB",
+        "eventType": "eq",
+        "originTimeUTC": 1796290311.31,
+        "latitudeDeg": 44.7775,
+        "longitudeDeg": -111.149833333333,
+        "depthKM": 8.91,
+        "magnitude": 0.15,
+        "isLocal": false,
+        "nearestTown": null
       },
       {
         "identifier": "mb90214113",
