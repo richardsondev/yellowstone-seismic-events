@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "29576a90149a6a326b85f1f645caa872c2706e4f",
+    "hashString": "aef2d98e2a4fd9c8b7df9881e78c1017c66ad00b",
     "events": [
       {
         "identifier": "uu80166901",
@@ -2166,6 +2166,22 @@
         "magnitude": 0,
         "isLocal": false,
         "nearestTown": null
+      },
+      {
+        "identifier": "uu80167136",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796444915.579998,
+        "latitudeDeg": 44.8095,
+        "longitudeDeg": -110.7005,
+        "depthKM": 2.06,
+        "magnitude": 0.37,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Mammoth, WY",
+          "bearing": "S",
+          "distanceKM": 18.593293596950144
+        }
       },
       {
         "identifier": "uu80167031",
