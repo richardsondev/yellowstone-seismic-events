@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "e659fd0af5827fd9039258516447dffeea5b9405",
+    "hashString": "9fcbb151f2f5b60339ca5d2de4828a3d2aaf4865",
     "events": [
       {
         "identifier": "uu80166901",
@@ -189,22 +189,6 @@
           "town": "Grayling, MT",
           "bearing": "E",
           "distanceKM": 18.97864321993194
-        }
-      },
-      {
-        "identifier": "uu80165871",
-        "authority": "UU",
-        "eventType": "eq",
-        "originTimeUTC": 1795451496.5099983,
-        "latitudeDeg": 38.471666666666664,
-        "longitudeDeg": -112.89433333333334,
-        "depthKM": 3.74,
-        "magnitude": 0.62,
-        "isLocal": true,
-        "nearestTown": {
-          "town": "Milford, UT",
-          "bearing": "NE",
-          "distanceKM": 13.115874063884467
         }
       },
       {
@@ -610,6 +594,22 @@
         "magnitude": -0.37,
         "isLocal": false,
         "nearestTown": null
+      },
+      {
+        "identifier": "uu80167146",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796445522.9500008,
+        "latitudeDeg": 44.81633333333333,
+        "longitudeDeg": -110.67433333333334,
+        "depthKM": 7.69,
+        "magnitude": 1.1,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Mammoth, WY",
+          "bearing": "S",
+          "distanceKM": 17.9793464047938
+        }
       },
       {
         "identifier": "mb90214473",
@@ -1400,6 +1400,18 @@
         }
       },
       {
+        "identifier": "mb90215333",
+        "authority": "MB",
+        "eventType": "eq",
+        "originTimeUTC": 1796438327.6100001,
+        "latitudeDeg": 44.7841666666667,
+        "longitudeDeg": -111.2465,
+        "depthKM": 6.98,
+        "magnitude": -0.34,
+        "isLocal": false,
+        "nearestTown": null
+      },
+      {
         "identifier": "mb90213998",
         "authority": "MB",
         "eventType": "eq",
@@ -2126,22 +2138,6 @@
         "magnitude": 1.28,
         "isLocal": false,
         "nearestTown": null
-      },
-      {
-        "identifier": "uu80008373",
-        "authority": "UU",
-        "eventType": "eq",
-        "originTimeUTC": 1795451506.9699974,
-        "latitudeDeg": 38.486666666666665,
-        "longitudeDeg": -112.87833333333333,
-        "depthKM": 4.9,
-        "magnitude": 0.65,
-        "isLocal": true,
-        "nearestTown": {
-          "town": "Milford, UT",
-          "bearing": "NE",
-          "distanceKM": 15.255513808986354
-        }
       },
       {
         "identifier": "uu80166496",
