@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "518fc2cfa052efc67371490be5f2e7c379dbdf4b",
+    "hashString": "9974f99425b45d89dbf575db9b5d859856ce77c0",
     "events": [
       {
         "identifier": "uu80166901",
@@ -1385,6 +1385,22 @@
           "town": "Junction, UT",
           "bearing": "WNW",
           "distanceKM": 8.160516517727032
+        }
+      },
+      {
+        "identifier": "uu80167316",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796717380.7999992,
+        "latitudeDeg": 41.11366666666667,
+        "longitudeDeg": -111.735,
+        "depthKM": 9.55,
+        "magnitude": 0.96,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Morgan, UT",
+          "bearing": "NNW",
+          "distanceKM": 9.905039816873963
         }
       },
       {
