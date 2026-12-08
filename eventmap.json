@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "9974f99425b45d89dbf575db9b5d859856ce77c0",
+    "hashString": "c2031c5897c169926d0fa363556294808e4f3380",
     "events": [
       {
         "identifier": "uu80166901",
@@ -554,6 +554,18 @@
           "bearing": "WNW",
           "distanceKM": 23.366701336201505
         }
+      },
+      {
+        "identifier": "mb90215493",
+        "authority": "MB",
+        "eventType": "eq",
+        "originTimeUTC": 1796627119.58,
+        "latitudeDeg": 44.7848333333333,
+        "longitudeDeg": -111.2745,
+        "depthKM": 8.83,
+        "magnitude": -0.12,
+        "isLocal": false,
+        "nearestTown": null
       },
       {
         "identifier": "uu80166581",
@@ -1433,22 +1445,6 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 14.488602313132477
-        }
-      },
-      {
-        "identifier": "uu80166021",
-        "authority": "UU",
-        "eventType": "eq",
-        "originTimeUTC": 1795542976.4099998,
-        "latitudeDeg": 38.51833333333333,
-        "longitudeDeg": -112.92383333333333,
-        "depthKM": 2.99,
-        "magnitude": 0.91,
-        "isLocal": true,
-        "nearestTown": {
-          "town": "Milford, UT",
-          "bearing": "NNE",
-          "distanceKM": 15.4811833193747
         }
       },
       {
