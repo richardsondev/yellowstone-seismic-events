@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "c2f81b419e377e96510b69ea03fbdb1ee0898236",
+    "hashString": "d0f1352db9d60a9c9d1c89a433b4d6514e08a634",
     "events": [
       {
         "identifier": "uu80166901",
@@ -97,6 +97,22 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 13.878803328031669
+        }
+      },
+      {
+        "identifier": "uu80167336",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796769221.3899994,
+        "latitudeDeg": 44.09016666666667,
+        "longitudeDeg": -110.47483333333334,
+        "depthKM": 9.42,
+        "magnitude": 0.81,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Moran, WY",
+          "bearing": "N",
+          "distanceKM": 27.778255095227856
         }
       },
       {
