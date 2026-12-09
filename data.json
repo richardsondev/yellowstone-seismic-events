@@ -1,6 +1,19 @@
 {
   "events": [
     {
+      "identifier": "us6000uh7m",
+      "authority": "US",
+      "eventType": "eq",
+      "originTimeUtc": 1796820137.454,
+      "latitudeDeg": 37.4605,
+      "longitudeDeg": -113.5904,
+      "depthKm": 7.252,
+      "magnitude": 2.5,
+      "isLocal": false,
+      "nearestTown": null,
+      "version": null
+    },
+    {
       "identifier": "uu80166901",
       "authority": "UU",
       "eventType": "eq",
@@ -531,19 +544,6 @@
       "magnitude": 0.13,
       "isLocal": true,
       "nearestTown": "{'town': 'Grayling, MT', 'bearing': 'SE', 'distanceKM': 7.876516246983724}",
-      "version": null
-    },
-    {
-      "identifier": "mb90214028",
-      "authority": "MB",
-      "eventType": "eq",
-      "originTimeUtc": 1795612602.21,
-      "latitudeDeg": 44.719,
-      "longitudeDeg": -111.148166666667,
-      "depthKm": 10.49,
-      "magnitude": -0.37,
-      "isLocal": false,
-      "nearestTown": null,
       "version": null
     },
     {
@@ -2143,19 +2143,6 @@
       "magnitude": 3.21,
       "isLocal": true,
       "nearestTown": "{'town': 'Milford, UT', 'bearing': 'NNE', 'distanceKM': 15.293195894375149}",
-      "version": null
-    },
-    {
-      "identifier": "uu80008383",
-      "authority": "UU",
-      "eventType": "eq",
-      "originTimeUtc": 1795614549.1899996,
-      "latitudeDeg": 42.10433333333334,
-      "longitudeDeg": -111.5295,
-      "depthKm": 7.76,
-      "magnitude": 0.78,
-      "isLocal": true,
-      "nearestTown": "{'town': 'Saint Charles, ID', 'bearing': 'W', 'distanceKM': 11.654280555850805}",
       "version": null
     },
     {

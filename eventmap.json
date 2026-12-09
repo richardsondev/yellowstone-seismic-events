@@ -1,8 +1,20 @@
 {
   "status": 200,
   "data": {
-    "hashString": "6f8e042d93c2ffb9148975e2c2dbb7c5ae3ff9b2",
+    "hashString": "a92b7612eca8b5f8967886f77202ede2406082a2",
     "events": [
+      {
+        "identifier": "us6000uh7m",
+        "authority": "US",
+        "eventType": "eq",
+        "originTimeUTC": 1796820137.454,
+        "latitudeDeg": 37.4605,
+        "longitudeDeg": -113.5904,
+        "depthKM": 7.252,
+        "magnitude": 2.5,
+        "isLocal": false,
+        "nearestTown": null
+      },
       {
         "identifier": "uu80166901",
         "authority": "UU",
@@ -626,18 +638,6 @@
           "bearing": "SE",
           "distanceKM": 7.876516246983724
         }
-      },
-      {
-        "identifier": "mb90214028",
-        "authority": "MB",
-        "eventType": "eq",
-        "originTimeUTC": 1795612602.21,
-        "latitudeDeg": 44.719,
-        "longitudeDeg": -111.148166666667,
-        "depthKM": 10.49,
-        "magnitude": -0.37,
-        "isLocal": false,
-        "nearestTown": null
       },
       {
         "identifier": "uu80167146",
@@ -2437,22 +2437,6 @@
           "town": "Milford, UT",
           "bearing": "NNE",
           "distanceKM": 15.293195894375149
-        }
-      },
-      {
-        "identifier": "uu80008383",
-        "authority": "UU",
-        "eventType": "eq",
-        "originTimeUTC": 1795614549.1899996,
-        "latitudeDeg": 42.10433333333334,
-        "longitudeDeg": -111.5295,
-        "depthKM": 7.76,
-        "magnitude": 0.78,
-        "isLocal": true,
-        "nearestTown": {
-          "town": "Saint Charles, ID",
-          "bearing": "W",
-          "distanceKM": 11.654280555850805
         }
       },
       {
