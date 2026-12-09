@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "bfeeffbb841ce31dd49522fc78ef73a52dfc89fc",
+    "hashString": "48d8ef96afb2f70c8450ae553f033c0e3dea39d8",
     "events": [
       {
         "identifier": "uu80166901",
@@ -736,6 +736,18 @@
         "longitudeDeg": -111.1225,
         "depthKM": 5.71,
         "magnitude": 0.1,
+        "isLocal": false,
+        "nearestTown": null
+      },
+      {
+        "identifier": "nn00928024",
+        "authority": "NN",
+        "eventType": "eq",
+        "originTimeUTC": 1796855780.0670002,
+        "latitudeDeg": 36.0974,
+        "longitudeDeg": -114.765,
+        "depthKM": 3.7273,
+        "magnitude": 1.59,
         "isLocal": false,
         "nearestTown": null
       },
@@ -1581,22 +1593,6 @@
           "town": "Lakeside, UT",
           "bearing": "NNW",
           "distanceKM": 25.892924650276562
-        }
-      },
-      {
-        "identifier": "uu80166141",
-        "authority": "UU",
-        "eventType": "eq",
-        "originTimeUTC": 1795647447.6599998,
-        "latitudeDeg": 38.49366666666667,
-        "longitudeDeg": -109.6635,
-        "depthKM": 4.1,
-        "magnitude": 2,
-        "isLocal": true,
-        "nearestTown": {
-          "town": "Moab, UT",
-          "bearing": "SW",
-          "distanceKM": 13.274641375121504
         }
       },
       {
