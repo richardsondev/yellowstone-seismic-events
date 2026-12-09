@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "c335462dfc00e3711615b5fef5986144f3bd8db8",
+    "hashString": "ce50152215c6704bbeb707c03fb11e940f40884a",
     "events": [
       {
         "identifier": "uu80166901",
@@ -900,18 +900,6 @@
         "longitudeDeg": -111.151666666667,
         "depthKM": 5.27,
         "magnitude": 0.04,
-        "isLocal": false,
-        "nearestTown": null
-      },
-      {
-        "identifier": "mb90213938",
-        "authority": "MB",
-        "eventType": "eq",
-        "originTimeUTC": 1795564465.4,
-        "latitudeDeg": 44.8218333333333,
-        "longitudeDeg": -111.337166666667,
-        "depthKM": 8.94,
-        "magnitude": 0.65,
         "isLocal": false,
         "nearestTown": null
       },
@@ -2749,6 +2737,22 @@
           "town": "Mammoth, WY",
           "bearing": "SSW",
           "distanceKM": 23.058805249971147
+        }
+      },
+      {
+        "identifier": "uu80167341",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796773769.5499992,
+        "latitudeDeg": 37.0175,
+        "longitudeDeg": -112.86616666666667,
+        "depthKM": 18.61,
+        "magnitude": 1.61,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Cane Beds, AZ",
+          "bearing": "NNE",
+          "distanceKM": 8.373527284879126
         }
       },
       {
