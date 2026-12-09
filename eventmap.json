@@ -1,20 +1,8 @@
 {
   "status": 200,
   "data": {
-    "hashString": "a92b7612eca8b5f8967886f77202ede2406082a2",
+    "hashString": "adc38586af5e26b7f4b6ca308829e9c9fb85de15",
     "events": [
-      {
-        "identifier": "us6000uh7m",
-        "authority": "US",
-        "eventType": "eq",
-        "originTimeUTC": 1796820137.454,
-        "latitudeDeg": 37.4605,
-        "longitudeDeg": -113.5904,
-        "depthKM": 7.252,
-        "magnitude": 2.5,
-        "isLocal": false,
-        "nearestTown": null
-      },
       {
         "identifier": "uu80166901",
         "authority": "UU",
@@ -549,6 +537,22 @@
           "town": "Lake, WY",
           "bearing": "WNW",
           "distanceKM": 23.366701336201505
+        }
+      },
+      {
+        "identifier": "uu80167351",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796783115.8899994,
+        "latitudeDeg": 38.51316666666666,
+        "longitudeDeg": -112.92016666666666,
+        "depthKM": 4.17,
+        "magnitude": 1.2,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Milford, UT",
+          "bearing": "NNE",
+          "distanceKM": 15.146745997255218
         }
       },
       {
@@ -1560,6 +1564,22 @@
         "nearestTown": null
       },
       {
+        "identifier": "uu80167361",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796789386.9199982,
+        "latitudeDeg": 37.02133333333333,
+        "longitudeDeg": -112.8695,
+        "depthKM": 18.64,
+        "magnitude": 1.76,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Cane Beds, AZ",
+          "bearing": "NNE",
+          "distanceKM": 8.691849259326865
+        }
+      },
+      {
         "identifier": "uu80167126",
         "authority": "UU",
         "eventType": "eq",
@@ -1837,6 +1857,22 @@
           "town": "Milford, UT",
           "bearing": "NNE",
           "distanceKM": 15.893967792317785
+        }
+      },
+      {
+        "identifier": "uu80167381",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796820137.0900002,
+        "latitudeDeg": 37.437333333333335,
+        "longitudeDeg": -113.56666666666666,
+        "depthKM": -1.04,
+        "magnitude": 2.44,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Central, UT",
+          "bearing": "ENE",
+          "distanceKM": 5.76379680980919
         }
       },
       {
