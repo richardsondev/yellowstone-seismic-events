@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "f7917b28b0622e26e68dd4b9850c294a2ae45319",
+    "hashString": "a0da147a4994affc27d379de88156950ce4b1cc2",
     "events": [
       {
         "identifier": "uu80166901",
@@ -833,6 +833,22 @@
           "town": "Little America, WY",
           "bearing": "NW",
           "distanceKM": 3.3886163696006166
+        }
+      },
+      {
+        "identifier": "uu80167391",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796834427.9099998,
+        "latitudeDeg": 38.515166666666666,
+        "longitudeDeg": -112.9205,
+        "depthKM": 4.16,
+        "magnitude": 1.18,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Milford, UT",
+          "bearing": "NNE",
+          "distanceKM": 15.32202952702863
         }
       },
       {
