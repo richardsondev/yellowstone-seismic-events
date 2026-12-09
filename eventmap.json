@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "a0da147a4994affc27d379de88156950ce4b1cc2",
+    "hashString": "a316ccc8054fb9786870090b6182e8b40397f9e4",
     "events": [
       {
         "identifier": "uu80166901",
@@ -2596,6 +2596,22 @@
         "nearestTown": null
       },
       {
+        "identifier": "uu80167396",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796846817.8099976,
+        "latitudeDeg": 37.022666666666666,
+        "longitudeDeg": -112.87166666666667,
+        "depthKM": 17.18,
+        "magnitude": 1.55,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Hildale, UT",
+          "bearing": "ENE",
+          "distanceKM": 8.717401129304124
+        }
+      },
+      {
         "identifier": "uu80167041",
         "authority": "UU",
         "eventType": "eq",
@@ -2785,22 +2801,6 @@
           "town": "Helper, UT",
           "bearing": "NE",
           "distanceKM": 2.253480392695797
-        }
-      },
-      {
-        "identifier": "uu80166126",
-        "authority": "UU",
-        "eventType": "eq",
-        "originTimeUTC": 1795639242.459999,
-        "latitudeDeg": 44.254333333333335,
-        "longitudeDeg": -110.79433333333333,
-        "depthKM": 4.59,
-        "magnitude": 0.98,
-        "isLocal": true,
-        "nearestTown": {
-          "town": "Old Faithful, WY",
-          "bearing": "S",
-          "distanceKM": 23.04802851528242
         }
       },
       {
