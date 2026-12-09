@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "db99b767888dd1fee4f559328509114af1050443",
+    "hashString": "f7917b28b0622e26e68dd4b9850c294a2ae45319",
     "events": [
       {
         "identifier": "uu80166901",
@@ -920,18 +920,6 @@
         "nearestTown": null
       },
       {
-        "identifier": "mb90213948",
-        "authority": "MB",
-        "eventType": "eq",
-        "originTimeUTC": 1795623989.97,
-        "latitudeDeg": 44.7863333333333,
-        "longitudeDeg": -111.8875,
-        "depthKM": 7.96,
-        "magnitude": 1.35,
-        "isLocal": false,
-        "nearestTown": null
-      },
-      {
         "identifier": "uu80166556",
         "authority": "UU",
         "eventType": "eq",
@@ -1826,6 +1814,22 @@
         "magnitude": 2.6,
         "isLocal": false,
         "nearestTown": null
+      },
+      {
+        "identifier": "uu80008413",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796812748.4299994,
+        "latitudeDeg": 37.035,
+        "longitudeDeg": -112.8975,
+        "depthKM": 12.74,
+        "magnitude": 0.9400000000000001,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Hildale, UT",
+          "bearing": "ENE",
+          "distanceKM": 7.0819596924779304
+        }
       },
       {
         "identifier": "uu80167061",
