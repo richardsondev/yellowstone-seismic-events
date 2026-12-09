@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "adc38586af5e26b7f4b6ca308829e9c9fb85de15",
+    "hashString": "895ef32b787993b43d327a5e57d785edbd03fa1b",
     "events": [
       {
         "identifier": "uu80166901",
@@ -2489,6 +2489,22 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 15.333663882820405
+        }
+      },
+      {
+        "identifier": "uu80167376",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796811471.2399979,
+        "latitudeDeg": 44.73283333333333,
+        "longitudeDeg": -110.87833333333333,
+        "depthKM": 5.3,
+        "magnitude": 0.45,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "West Yellowstone, MT",
+          "bearing": "ENE",
+          "distanceKM": 19.50119333762159
         }
       },
       {
