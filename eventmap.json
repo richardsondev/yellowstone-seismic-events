@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "4addf68a028af247867134b2962957d134f1269f",
+    "hashString": "01e01a8e297d2825777156f8a8dc960b58253b6c",
     "events": [
       {
         "identifier": "uu80166901",
@@ -373,6 +373,22 @@
           "town": "Springdale, UT",
           "bearing": "ENE",
           "distanceKM": 13.067164129879867
+        }
+      },
+      {
+        "identifier": "uu80167556",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1797021019.619999,
+        "latitudeDeg": 38.47566666666667,
+        "longitudeDeg": -112.896,
+        "depthKM": 3.24,
+        "magnitude": 1.5,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Milford, UT",
+          "bearing": "NE",
+          "distanceKM": 13.29246829655713
         }
       },
       {
