@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "a595de994915746b0860baf7c30eef453797dc41",
+    "hashString": "e97d68edbe18cecfc32583a449d1ddc705e490f6",
     "events": [
       {
         "identifier": "uu80166901",
@@ -649,6 +649,22 @@
           "town": "Paragonah, UT",
           "bearing": "N",
           "distanceKM": 20.538815391969024
+        }
+      },
+      {
+        "identifier": "uu80167531",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1796990436.4099998,
+        "latitudeDeg": 44.73383333333334,
+        "longitudeDeg": -110.955,
+        "depthKM": 2.2,
+        "magnitude": 0.08,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "West Yellowstone, MT",
+          "bearing": "NE",
+          "distanceKM": 14.230454678520488
         }
       },
       {
