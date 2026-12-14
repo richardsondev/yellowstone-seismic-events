@@ -144,19 +144,6 @@
       "version": null
     },
     {
-      "identifier": "us6000ugqw",
-      "authority": "US",
-      "eventType": "eq",
-      "originTimeUtc": 1796661931.257,
-      "latitudeDeg": 42.5155,
-      "longitudeDeg": -111.8379,
-      "depthKm": 10.0,
-      "magnitude": 2.8,
-      "isLocal": false,
-      "nearestTown": null,
-      "version": null
-    },
-    {
       "identifier": "nn00928174",
       "authority": "NN",
       "eventType": "eq",
@@ -167,6 +154,19 @@
       "magnitude": 1.78,
       "isLocal": false,
       "nearestTown": null,
+      "version": null
+    },
+    {
+      "identifier": "uu80008423",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1797142231.2699986,
+      "latitudeDeg": 36.984,
+      "longitudeDeg": -112.39416666666666,
+      "depthKm": 19.23,
+      "magnitude": 1.78,
+      "isLocal": true,
+      "nearestTown": "{'town': 'Fredonia, AZ', 'bearing': 'ENE', 'distanceKM': 12.52069506090107}",
       "version": null
     },
     {
@@ -469,6 +469,19 @@
       "version": null
     },
     {
+      "identifier": "uu80167621",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1797129683.2199993,
+      "latitudeDeg": 37.431,
+      "longitudeDeg": -113.57016666666667,
+      "depthKm": 6.96,
+      "magnitude": 1.45,
+      "isLocal": true,
+      "nearestTown": "{'town': 'Central, UT', 'bearing': 'ENE', 'distanceKM': 5.227602212530538}",
+      "version": null
+    },
+    {
       "identifier": "mb90215223",
       "authority": "MB",
       "eventType": "eq",
@@ -729,6 +742,19 @@
       "version": null
     },
     {
+      "identifier": "uu80167631",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1797139133.7999992,
+      "latitudeDeg": 44.6665,
+      "longitudeDeg": -110.01316666666666,
+      "depthKm": 13.08,
+      "magnitude": 1.06,
+      "isLocal": true,
+      "nearestTown": "{'town': 'Pahaska Tepee, WY', 'bearing': 'NNW', 'distanceKM': 18.72584977513821}",
+      "version": null
+    },
+    {
       "identifier": "uu80166976",
       "authority": "UU",
       "eventType": "eq",
@@ -986,6 +1012,19 @@
       "magnitude": 1.29,
       "isLocal": true,
       "nearestTown": "{'town': 'Emery, UT', 'bearing': 'WNW', 'distanceKM': 17.382108272397215}",
+      "version": null
+    },
+    {
+      "identifier": "uu80008433",
+      "authority": "UU",
+      "eventType": "eq",
+      "originTimeUtc": 1797122946.15,
+      "latitudeDeg": 37.43083333333333,
+      "longitudeDeg": -113.57316666666667,
+      "depthKm": 8.09,
+      "magnitude": 1.6600000000000001,
+      "isLocal": true,
+      "nearestTown": "{'town': 'Central, UT', 'bearing': 'ENE', 'distanceKM': 4.969854020840891}",
       "version": null
     },
     {
