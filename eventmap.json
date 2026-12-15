@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "b17f9c4d34c4f6c6edd14fad59bfc318809b84c2",
+    "hashString": "435afadd649eae8d609e0c5bde2c5de0eaf17f80",
     "events": [
       {
         "identifier": "uu80167616",
@@ -300,6 +300,18 @@
         "longitudeDeg": -111.155833333333,
         "depthKM": 3.85,
         "magnitude": -0.04,
+        "isLocal": false,
+        "nearestTown": null
+      },
+      {
+        "identifier": "nn00928252",
+        "authority": "NN",
+        "eventType": "eq",
+        "originTimeUTC": 1797374385.697,
+        "latitudeDeg": 36.0481,
+        "longitudeDeg": -114.7278,
+        "depthKM": 15.6954,
+        "magnitude": 1.8,
         "isLocal": false,
         "nearestTown": null
       },
@@ -1373,6 +1385,22 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 13.305696800898621
+        }
+      },
+      {
+        "identifier": "uu80167801",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1797374474.58,
+        "latitudeDeg": 38.239666666666665,
+        "longitudeDeg": -111.3025,
+        "depthKM": 6.04,
+        "magnitude": 1.56,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Grover, UT",
+          "bearing": "ENE",
+          "distanceKM": 4.670786395466817
         }
       },
       {
