@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "7326b9be8cad499d8cb9e101f6f1e088adb702a8",
+    "hashString": "afcfe8ed35727ef2672735ba6c844c69012e37e6",
     "events": [
       {
         "identifier": "uu80167616",
@@ -1593,6 +1593,22 @@
           "town": "Cane Beds, AZ",
           "bearing": "NNE",
           "distanceKM": 8.373527284879126
+        }
+      },
+      {
+        "identifier": "uu80167846",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1797414870.9099998,
+        "latitudeDeg": 44.62883333333333,
+        "longitudeDeg": -110.34233333333333,
+        "depthKM": 5.72,
+        "magnitude": 0.73,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Lake, WY",
+          "bearing": "NNE",
+          "distanceKM": 9.82041362830278
         }
       },
       {
