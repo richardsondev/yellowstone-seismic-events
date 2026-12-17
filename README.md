@@ -1,5 +1,7 @@
 # yellowstone-seismic-events
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=yellowstone-earthquakes,rocky-mountain-power-outages)
+
 History of Yellowstone and Utah area seismographic data collected by University of Utah seismograph stations using the Git scraping technique ([Simon Willison's git scraping](https://simonwillison.net/2021/Mar/5/git-scraping/)).
 
 See more information here: https://quake.utah.edu/earthquake-center/quake-map
