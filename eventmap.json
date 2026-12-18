@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "e1c96d6d90e266ff52d9ba9f0a488dbf7361720b",
+    "hashString": "06f02a69784d2bb2cc5678f58a7dd8f692237cd4",
     "events": [
       {
         "identifier": "uu80167616",
@@ -113,6 +113,22 @@
           "town": "Moran, WY",
           "bearing": "N",
           "distanceKM": 27.778255095227856
+        }
+      },
+      {
+        "identifier": "uu80167926",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1797564956.0999985,
+        "latitudeDeg": 44.80433333333333,
+        "longitudeDeg": -110.82733333333333,
+        "depthKM": 5.03,
+        "magnitude": 0.8200000000000001,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Mammoth, WY",
+          "bearing": "SSW",
+          "distanceKM": 21.506056818496116
         }
       },
       {
@@ -778,18 +794,6 @@
           "bearing": "NNW",
           "distanceKM": 18.72584977513821
         }
-      },
-      {
-        "identifier": "mb90215218",
-        "authority": "MB",
-        "eventType": "eq",
-        "originTimeUTC": 1796396447.94,
-        "latitudeDeg": 44.64,
-        "longitudeDeg": -112.1055,
-        "depthKM": 8.79,
-        "magnitude": 1.08,
-        "isLocal": false,
-        "nearestTown": null
       },
       {
         "identifier": "uu80167361",
