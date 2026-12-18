@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "3c8a9de841ebfde8c687bbc4ec0e799200d1dd5f",
+    "hashString": "8f9e03ee26b160b58527a149509aeba0fc477c60",
     "events": [
       {
         "identifier": "uu80167616",
@@ -33,22 +33,6 @@
           "town": "West Yellowstone, MT",
           "bearing": "NW",
           "distanceKM": 3.534797544737447
-        }
-      },
-      {
-        "identifier": "uu80167091",
-        "authority": "UU",
-        "eventType": "eq",
-        "originTimeUTC": 1796410867.85,
-        "latitudeDeg": 38.27466666666667,
-        "longitudeDeg": -112.3,
-        "depthKM": 9.33,
-        "magnitude": 1.27,
-        "isLocal": true,
-        "nearestTown": {
-          "town": "Junction, UT",
-          "bearing": "WNW",
-          "distanceKM": 8.123774522620055
         }
       },
       {
@@ -230,6 +214,22 @@
         "magnitude": 0.19,
         "isLocal": false,
         "nearestTown": null
+      },
+      {
+        "identifier": "uu80167976",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1797618556.08,
+        "latitudeDeg": 42.455666666666666,
+        "longitudeDeg": -111.2695,
+        "depthKM": 6.26,
+        "magnitude": 1.57,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Bennington, ID",
+          "bearing": "NNE",
+          "distanceKM": 8.425500015032434
+        }
       },
       {
         "identifier": "uu80167211",
