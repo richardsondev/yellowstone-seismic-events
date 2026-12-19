@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "f9f18dc8c580a7f942507412f91924d1894650c2",
+    "hashString": "be1a758f7e6750367cfcdc42ff7e7a773a845c2e",
     "events": [
       {
         "identifier": "uu80167616",
@@ -1408,6 +1408,18 @@
         "longitudeDeg": -111.161833333333,
         "depthKM": 9.41,
         "magnitude": 0.28,
+        "isLocal": false,
+        "nearestTown": null
+      },
+      {
+        "identifier": "nn00928403",
+        "authority": "NN",
+        "eventType": "eq",
+        "originTimeUTC": 1797639775.073,
+        "latitudeDeg": 36.3341,
+        "longitudeDeg": -114.9057,
+        "depthKM": 4.1654,
+        "magnitude": 1.53,
         "isLocal": false,
         "nearestTown": null
       },
