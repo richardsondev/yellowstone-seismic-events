@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "e31a8a9b6060d3207ec892d12ad9fe86ae59b3c1",
+    "hashString": "5c686045a980764e68fc6bbed057193bb830b75c",
     "events": [
       {
         "identifier": "uu80167616",
@@ -900,22 +900,6 @@
         }
       },
       {
-        "identifier": "uu80167291",
-        "authority": "UU",
-        "eventType": "eq",
-        "originTimeUTC": 1796663564.5099983,
-        "latitudeDeg": 37.7745,
-        "longitudeDeg": -112.32716666666667,
-        "depthKM": 2,
-        "magnitude": 2.02,
-        "isLocal": true,
-        "nearestTown": {
-          "town": "Panguitch, UT",
-          "bearing": "ESE",
-          "distanceKM": 10.952094900541463
-        }
-      },
-      {
         "identifier": "mb90221453",
         "authority": "MB",
         "eventType": "eq",
@@ -1290,6 +1274,18 @@
           "bearing": "SSW",
           "distanceKM": 18.380993423528526
         }
+      },
+      {
+        "identifier": "mb90221748",
+        "authority": "MB",
+        "eventType": "eq",
+        "originTimeUTC": 1797819704.95,
+        "latitudeDeg": 44.7443333333333,
+        "longitudeDeg": -111.141333333333,
+        "depthKM": 7.09,
+        "magnitude": 0.07,
+        "isLocal": false,
+        "nearestTown": null
       },
       {
         "identifier": "uu80167576",
