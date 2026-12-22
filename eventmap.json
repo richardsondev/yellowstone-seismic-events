@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "e294b4beaa54cacc54dedc14f5a8171f6509517f",
+    "hashString": "a1e31a5cfc7d33594c9e0fead0ca1dcd5c106e5a",
     "events": [
       {
         "identifier": "uu80167616",
@@ -249,6 +249,22 @@
           "town": "Bennington, ID",
           "bearing": "NNE",
           "distanceKM": 8.425500015032434
+        }
+      },
+      {
+        "identifier": "uu80168446",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1797897229.6499977,
+        "latitudeDeg": 39.30583333333333,
+        "longitudeDeg": -111.21083333333333,
+        "depthKM": -1.7,
+        "magnitude": 1.2,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Orangeville, UT",
+          "bearing": "WNW",
+          "distanceKM": 16.121592942510745
         }
       },
       {
@@ -972,18 +988,6 @@
         "longitudeDeg": -111.527,
         "depthKM": 11.2,
         "magnitude": 1.54,
-        "isLocal": false,
-        "nearestTown": null
-      },
-      {
-        "identifier": "mb90218223",
-        "authority": "MB",
-        "eventType": "eq",
-        "originTimeUTC": 1796688315.92,
-        "latitudeDeg": 44.7141666666667,
-        "longitudeDeg": -111.8035,
-        "depthKM": 7.26,
-        "magnitude": 0.54,
         "isLocal": false,
         "nearestTown": null
       },
