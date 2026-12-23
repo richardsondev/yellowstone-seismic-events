@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "9237ad18fe859a2e056ee9a809bcc2c0acd6573d",
+    "hashString": "79b0f8ec2e8f758a475c45128caf5ee81a4e7abf",
     "events": [
       {
         "identifier": "uu80167616",
@@ -1497,6 +1497,22 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 18.193789903141642
+        }
+      },
+      {
+        "identifier": "uu80168551",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1798013274.9300003,
+        "latitudeDeg": 44.43033333333333,
+        "longitudeDeg": -111.04516666666666,
+        "depthKM": 7.12,
+        "magnitude": 0.7000000000000001,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Old Faithful, WY",
+          "bearing": "W",
+          "distanceKM": 17.02959266629129
         }
       },
       {
