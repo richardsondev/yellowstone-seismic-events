@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "8a4c01f03e73a4c9aa06442ea44b9d8ea2d77aff",
+    "hashString": "bac92e0c9cd491c261d1271a8e701b477940c957",
     "events": [
       {
         "identifier": "uu80167616",
@@ -600,6 +600,18 @@
         "longitudeDeg": -111.264,
         "depthKM": 9.75,
         "magnitude": 0.77,
+        "isLocal": false,
+        "nearestTown": null
+      },
+      {
+        "identifier": "mb90222008",
+        "authority": "MB",
+        "eventType": "eq",
+        "originTimeUTC": 1798060476.8400002,
+        "latitudeDeg": 44.8141666666667,
+        "longitudeDeg": -111.468166666667,
+        "depthKM": 10.81,
+        "magnitude": 1.08,
         "isLocal": false,
         "nearestTown": null
       },
