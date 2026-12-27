@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "9bd9b4ff794510156d25622c6373d9213b408372",
+    "hashString": "dc2caa0a783c40333d9c66409f77c42111466594",
     "events": [
       {
         "identifier": "mb90221898",
@@ -68,18 +68,6 @@
         "longitudeDeg": -111.558833333333,
         "depthKM": 8.6,
         "magnitude": 1.28,
-        "isLocal": false,
-        "nearestTown": null
-      },
-      {
-        "identifier": "mb90221698",
-        "authority": "MB",
-        "eventType": "eq",
-        "originTimeUTC": 1797743107.75,
-        "latitudeDeg": 44.7251666666667,
-        "longitudeDeg": -111.121666666667,
-        "depthKM": 9.29,
-        "magnitude": 0.22,
         "isLocal": false,
         "nearestTown": null
       },
@@ -697,22 +685,6 @@
           "town": "Old Faithful, WY",
           "bearing": "W",
           "distanceKM": 15.687003428602937
-        }
-      },
-      {
-        "identifier": "uu80167631",
-        "authority": "UU",
-        "eventType": "eq",
-        "originTimeUTC": 1797139133.7999992,
-        "latitudeDeg": 44.6665,
-        "longitudeDeg": -110.01316666666666,
-        "depthKM": 13.08,
-        "magnitude": 1.06,
-        "isLocal": true,
-        "nearestTown": {
-          "town": "Pahaska Tepee, WY",
-          "bearing": "NNW",
-          "distanceKM": 18.72584977513821
         }
       },
       {
