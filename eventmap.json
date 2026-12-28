@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "835f55fe81fe3b27a8bb363a93d4c396dac858ca",
+    "hashString": "a8229c8d0580e6116242bbdde5c20597c3af86f3",
     "events": [
       {
         "identifier": "mb90221898",
@@ -1073,6 +1073,22 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 14.722873086379263
+        }
+      },
+      {
+        "identifier": "uu80168806",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1798383051.5499992,
+        "latitudeDeg": 40.758,
+        "longitudeDeg": -111.6115,
+        "depthKM": 11.56,
+        "magnitude": 1.82,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Park City, UT",
+          "bearing": "NW",
+          "distanceKM": 15.696000492120787
         }
       },
       {
