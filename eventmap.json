@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "9ccaabc139c630d253175166268c3a0391cb77e0",
+    "hashString": "6801712df466cb9687f68bc389641ef0f0556354",
     "events": [
       {
         "identifier": "mb90221898",
@@ -1242,6 +1242,22 @@
         "magnitude": 0.02,
         "isLocal": false,
         "nearestTown": null
+      },
+      {
+        "identifier": "uu80168831",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1798396597.1100006,
+        "latitudeDeg": 37.716,
+        "longitudeDeg": -112.6695,
+        "depthKM": -1.86,
+        "magnitude": 2.2,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Brian Head, UT",
+          "bearing": "E",
+          "distanceKM": 16.157107207308307
+        }
       },
       {
         "identifier": "uu80167846",
