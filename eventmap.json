@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "be17e65b7278fc7ac400c4b9b736cfcf8e2d6c4b",
+    "hashString": "835f55fe81fe3b27a8bb363a93d4c396dac858ca",
     "events": [
       {
         "identifier": "mb90221898",
@@ -1245,6 +1245,22 @@
           "town": "Brian Head, UT",
           "bearing": "E",
           "distanceKM": 16.157107207308307
+        }
+      },
+      {
+        "identifier": "uu80168866",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1798472389.0999985,
+        "latitudeDeg": 38.5215,
+        "longitudeDeg": -112.881,
+        "depthKM": 2.48,
+        "magnitude": 2.97,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Milford, UT",
+          "bearing": "NE",
+          "distanceKM": 17.87986990424818
         }
       },
       {
