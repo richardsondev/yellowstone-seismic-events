@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "7cac2b2d2749aec1ff5944958403693d27de4ebd",
+    "hashString": "b9d65cd1e695085fa1118cb233047637d1cdfcd0",
     "events": [
       {
         "identifier": "mb90221898",
@@ -1265,6 +1265,22 @@
           "town": "Milford, UT",
           "bearing": "NE",
           "distanceKM": 18.115932125830803
+        }
+      },
+      {
+        "identifier": "uu80168746",
+        "authority": "UU",
+        "eventType": "eq",
+        "originTimeUTC": 1798300979.289997,
+        "latitudeDeg": 39.190666666666665,
+        "longitudeDeg": -111.91183333333333,
+        "depthKM": 10.06,
+        "magnitude": 0.37,
+        "isLocal": true,
+        "nearestTown": {
+          "town": "Fayette, UT",
+          "bearing": "SW",
+          "distanceKM": 6.1149263535139005
         }
       },
       {
