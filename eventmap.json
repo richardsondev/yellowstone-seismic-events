@@ -1,7 +1,7 @@
 {
   "status": 200,
   "data": {
-    "hashString": "8ee6f32a6e61eb856162ad6b373beb90624a397c",
+    "hashString": "7b57f1e3c9fd156aa4b3e11b682efaaa6f9b400e",
     "events": [
       {
         "identifier": "uu80168721",
@@ -76,6 +76,18 @@
         "longitudeDeg": -111.202166666667,
         "depthKM": 3.78,
         "magnitude": -0.15,
+        "isLocal": false,
+        "nearestTown": null
+      },
+      {
+        "identifier": "mb90222993",
+        "authority": "MB",
+        "eventType": "eq",
+        "originTimeUTC": 1798782751.58,
+        "latitudeDeg": 44.8188333333333,
+        "longitudeDeg": -111.438333333333,
+        "depthKM": 5.52,
+        "magnitude": 0.04,
         "isLocal": false,
         "nearestTown": null
       },
@@ -1634,6 +1646,18 @@
           "bearing": "W",
           "distanceKM": 17.02959266629129
         }
+      },
+      {
+        "identifier": "mb90222953",
+        "authority": "MB",
+        "eventType": "eq",
+        "originTimeUTC": 1798752332.4,
+        "latitudeDeg": 44.7495,
+        "longitudeDeg": -111.1735,
+        "depthKM": 9.42,
+        "magnitude": -0.11,
+        "isLocal": false,
+        "nearestTown": null
       },
       {
         "identifier": "nn00928620",
